@@ -1,18 +1,62 @@
-# 🌍 지형 탐험가 (Geography Explorer)
+<div align="center">
 
-> **전 세계와 대한민국의 165개 지질 명소를 내셔널 지오그래픽 에디토리얼 다크(NatGeo Editorial Dark) UI, 4단 풀스크린 스냅 슬라이드, 240×240 고해상도 절차적 3D 디오라마, 실시간 GLSL 3D 등고선·지질 단면 시각화, 고해상도 위성지도, 그리고 다크/페이퍼 지형 매거진(4단계 교육과정 난이도 전환)으로 입체 탐구하는 차세대 지리·지구과학 웹 플랫폼**
+![지형 탐험가 (Geo-Ex) Banner](./docs/assets/banner.svg)
 
-[![React](https://img.shields.io/badge/React-19.0-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Three.js](https://img.shields.io/badge/Three.js_0.183-R3F_v9-black?style=flat-square&logo=three.js&logoColor=white)](https://threejs.org/)
-[![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Vite](https://img.shields.io/badge/Vite-6.2-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Version](https://img.shields.io/badge/Version-1.4.0-FFCC00?style=flat-square)](CHANGELOG.md)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+# 지형 탐험가 (Geo-Ex)
 
-![Geography Explorer 3D Procedural Diorama Showcase](docs/assets/showcase_3d_highlights.jpg)
+**세계와 대한민국 165개 지질 명소를 3D 디오라마·등고선·지질 단면으로 탐구하는 지구과학 플랫폼**  
+*3D Procedural Terrain Diorama, GLSL Contour & Geological Cross-Section Platform (165 Sites)*
+
+![Three.js](https://img.shields.io/badge/Three.js-WebGL_3D-000000?style=flat-square&logo=threedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-React_19-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Archive](https://img.shields.io/badge/Archive-165_Geological_Sites-D97706?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-F59E0B?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/geo-ex/)
+
+[🌐 라이브 데모](https://ll7098ll.github.io/geo-ex/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+
+</div>
 
 ---
+
+## ✨ 핵심 기능
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="세계·한국 165개 지질 명소 아카이브" />
+      <strong>세계·한국 165개 지질 명소 아카이브</strong><br/><br/>
+      화산·카르스트·빙하·해안·하천 등 핵심 지형 카테고리와 165개 실제 명소의 실사 이미지·지질 정보를 수록했습니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="240×240 고해상도 절차적 3D 디오라마" />
+      <strong>240×240 고해상도 절차적 3D 디오라마</strong><br/><br/>
+      Three.js와 커스텀 GLSL 셰이더로 실시간 회전 가능한 3D 지형 메쉬, 등고선 오버레이, 지질 단면을 렌더링합니다.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f3.svg" width="32" align="left" hspace="10" alt="4단 풀스크린 에디토리얼 스냅 UI" />
+      <strong>4단 풀스크린 에디토리얼 스냅 UI</strong><br/><br/>
+      내셔널 지오그래픽 감성의 다크·페이퍼 듀얼 테마와 히어로·위성지도·3D 디오라마·지형 매거진 4단 뷰를 제공합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="초·중·고·전공 4단계 난이도 전환" />
+      <strong>초·중·고·전공 4단계 난이도 전환</strong><br/><br/>
+      동일한 지질 명소를 학습자 수준에 맞춰 4단계 교육과정 해설로 즉시 전환해 수업과 자기주도 탐구에 활용합니다.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏗️ 아키텍처 및 워크플로
+
+<div align="center">
+
+![지형 탐험가 (Geo-Ex) Architecture & Workflow](./docs/assets/architecture.svg)
+
+</div>
+
+---
+
+## 📖 상세 안내 및 가이드
 
 ## 📌 1. 프로젝트 개요 (Overview)
 

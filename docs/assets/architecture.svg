@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" width="1120" height="300" fill="none" role="img" aria-label="지형 카테고리 선택 → 위성 지도 탐색 → 3D 디오라마·단면 분석 → 4단계 매거진 학습">
+  <defs>
+    <marker id="wf-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 1L10 5L0 9Z" fill="#F59E0B"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="300" rx="18" fill="#11131B" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.5"/>
+  <text x="36" y="44" fill="#F8FAFC" font-family="Pretendard, 'Malgun Gothic', -apple-system, sans-serif" font-size="18" font-weight="700">지형 카테고리 선택 → 위성 지도 탐색 → 3D 디오라마·단면 분석 → 4단계 매거진 학습</text>
+  <g transform="translate(36, 72)">
+    <rect width="234" height="196" rx="12" fill="#1C1F2B" stroke="#F59E0B" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect x="16" y="16" width="68" height="22" rx="6" fill="#F59E0B" fill-opacity="0.18"/>
+    <text x="50" y="31" fill="#F59E0B" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle">STEP 1</text>
+    <text x="16" y="64" fill="#F8FAFC" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="700">165개 명소 아카이브</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 한국·세계 지질 분류</text>
+    <text x="16" y="118" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 실사 WebP 경관 자산</text>
+    <text x="16" y="142" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 좌표·지질시대 메타데이터</text>
+    <text x="16" y="178" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="10.5">src/constants/places/</text>
+  </g>
+  <line x1="270" y1="170" x2="300" y2="170" stroke="#F59E0B" stroke-width="2" marker-end="url(#wf-arrow)"/>
+  <g transform="translate(304, 72)">
+    <rect width="234" height="196" rx="12" fill="#1C1F2B" stroke="#38BDF8" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect x="16" y="16" width="68" height="22" rx="6" fill="#38BDF8" fill-opacity="0.18"/>
+    <text x="50" y="31" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle">STEP 2</text>
+    <text x="16" y="64" fill="#F8FAFC" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="700">절차적 3D 디오라마</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 240×240 지형 메쉬 생성</text>
+    <text x="16" y="118" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• GLSL 등고선·단면 셰이더</text>
+    <text x="16" y="142" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 마우스/터치 360° 회전</text>
+    <text x="16" y="178" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="10.5">src/components/</text>
+  </g>
+  <line x1="538" y1="170" x2="568" y2="170" stroke="#F59E0B" stroke-width="2" marker-end="url(#wf-arrow)"/>
+  <g transform="translate(572, 72)">
+    <rect width="234" height="196" rx="12" fill="#1C1F2B" stroke="#10B981" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect x="16" y="16" width="68" height="22" rx="6" fill="#10B981" fill-opacity="0.18"/>
+    <text x="50" y="31" fill="#10B981" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle">STEP 3</text>
+    <text x="16" y="64" fill="#F8FAFC" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="700">4단 스냅 슬라이드 UX</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 히어로 시네마틱 전환</text>
+    <text x="16" y="118" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 위성 지도 연동 탐색</text>
+    <text x="16" y="142" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 다크/페이퍼 테마 전환</text>
+    <text x="16" y="178" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="10.5">src/components/slides/</text>
+  </g>
+  <line x1="806" y1="170" x2="836" y2="170" stroke="#F59E0B" stroke-width="2" marker-end="url(#wf-arrow)"/>
+  <g transform="translate(840, 72)">
+    <rect width="234" height="196" rx="12" fill="#1C1F2B" stroke="#F97316" stroke-opacity="0.52" stroke-width="1.2"/>
+    <rect x="16" y="16" width="68" height="22" rx="6" fill="#F97316" fill-opacity="0.18"/>
+    <text x="50" y="31" fill="#F97316" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle">STEP 4</text>
+    <text x="16" y="64" fill="#F8FAFC" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14.5" font-weight="700">교육과정 매거진</text>
+    <text x="16" y="94" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 초등~심화 4단계 해설</text>
+    <text x="16" y="118" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• 지형 형성 과정 요약</text>
+    <text x="16" y="142" fill="#A1A1AA" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12">• GitHub Pages 라이브 서빙</text>
+    <text x="16" y="178" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="10.5">dist/ · Pages</text>
+  </g>
+</svg>

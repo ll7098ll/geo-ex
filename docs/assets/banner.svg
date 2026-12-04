@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none" role="img" aria-label="지형 탐험가 (Geo-Ex) Banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F1117"/>
+      <stop offset="55%" stop-color="#151822"/>
+      <stop offset="100%" stop-color="#1B1F2E"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="84%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="14%" cy="85%" r="42%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.065"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#dotgrid)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.25" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.5"/>
+
+  <!-- Left Brand Logo Mark -->
+  <g transform="translate(56, 68)">
+    <rect width="72" height="72" rx="18" fill="#151822"/>
+    <rect x="1" y="1" width="70" height="70" rx="17" stroke="#F59E0B" stroke-opacity="0.38" stroke-width="1.8"/>
+    
+    <circle cx="36" cy="36" r="20" fill="#F59E0B" fill-opacity="0.16" stroke="#F59E0B" stroke-width="2"/>
+    <polygon points="36,20 42,36 36,52 30,36" fill="#38BDF8" fill-opacity="0.28" stroke="#38BDF8" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="36,20 42,36 36,36" fill="#38BDF8"/>
+    <circle cx="36" cy="36" r="3" fill="#F8FAFC"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <g transform="translate(148, 74)">
+    <text x="0" y="34" fill="#F8FAFC" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="36" font-weight="800" letter-spacing="-0.02em">지형 탐험가 (Geo-Ex)</text>
+    <rect x="418" y="9" width="136" height="24" rx="12" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B" stroke-opacity="0.5"/>
+    <text x="486" y="25" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle">165 Sites · 3D</text>
+    <text x="0" y="66" fill="#A1A1AA" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif" font-size="16.5" font-weight="500">240×240 절차적 3D 디오라마 · GLSL 등고선 · 4단계 교육과정 지형 매거진</text>
+  </g>
+
+  <!-- Feature Pills -->
+  <g transform="translate(56, 188)" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="143" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="17" cy="18" r="4" fill="#F59E0B"/>
+    <text x="29" y="22.5" fill="#E4E4E7">165개 지질 명소</text>
+    <rect x="153" y="0" width="160" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="170" cy="18" r="4" fill="#38BDF8"/>
+    <text x="182" y="22.5" fill="#E4E4E7">3D 절차적 디오라마</text>
+    <rect x="323" y="0" width="156" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="340" cy="18" r="4" fill="#10B981"/>
+    <text x="352" y="22.5" fill="#E4E4E7">GLSL 등고선·단면</text>
+    <rect x="489" y="0" width="165" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="506" cy="18" r="4" fill="#F97316"/>
+    <text x="518" y="22.5" fill="#E4E4E7">4단계 난이도 매거진</text>
+  </g>
+
+  <!-- Footer Tech Meta -->
+  <text x="56" y="268" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="11.5">React 19 · TypeScript · Three.js · R3F · Tailwind CSS v4 · Vite</text>
+
+  <!-- Right Stylized Preview Card -->
+  <g transform="translate(812, 46)">
+    
+    <rect width="332" height="228" rx="14" fill="#1C1E26" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
+    <rect width="332" height="28" rx="14" fill="#252834"/>
+    <rect y="14" width="332" height="14" fill="#252834"/>
+    <circle cx="16" cy="14" r="3.5" fill="#FF5F56"/>
+    <circle cx="28" cy="14" r="3.5" fill="#FFBD2E"/>
+    <circle cx="40" cy="14" r="3.5" fill="#27C93F"/>
+    <rect x="104" y="8" width="124" height="12" rx="6" fill="#14161D"/>
+    <text x="166" y="17" fill="#A1A1AA" font-family="'JetBrains Mono', monospace" font-size="8" text-anchor="middle">/geo-ex/3d-diorama</text>
+    <rect x="12" y="38" width="214" height="178" rx="8" fill="#11131A" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <ellipse cx="119" cy="126" rx="76" ry="30" stroke="#F59E0B" stroke-opacity="0.35" stroke-dasharray="4 3"/>
+    <ellipse cx="119" cy="126" rx="54" ry="54" stroke="#38BDF8" stroke-opacity="0.22"/>
+    <circle cx="119" cy="126" r="34" fill="#F59E0B" fill-opacity="0.20" stroke="#F59E0B" stroke-width="2"/>
+    <path d="M85 126 Q119 102 153 126 Q119 150 85 126Z" stroke="#38BDF8" stroke-width="1.4" fill="none"/>
+    <circle cx="176" cy="108" r="7" fill="#10B981"/>
+    <line x1="119" y1="68" x2="119" y2="184" stroke="#FFFFFF" stroke-opacity="0.16" stroke-dasharray="3 3"/>
+    <rect x="20" y="190" width="90" height="18" rx="5" fill="#1E212B"/>
+    <text x="30" y="202" fill="#38BDF8" font-family="'JetBrains Mono', monospace" font-size="8.5">3D WebGL · 60fps</text>
+    <rect x="234" y="38" width="86" height="178" rx="8" fill="#161822" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <rect x="242" y="48" width="70" height="8" rx="3" fill="#2D3140"/>
+    <rect x="242" y="64" width="70" height="28" rx="5" fill="#222532"/>
+    <rect x="248" y="78" width="52" height="5" rx="2.5" fill="#F59E0B"/>
+    <rect x="242" y="100" width="70" height="28" rx="5" fill="#222532"/>
+    <rect x="248" y="114" width="38" height="5" rx="2.5" fill="#38BDF8"/>
+    <rect x="242" y="136" width="70" height="28" rx="5" fill="#222532"/>
+    <rect x="248" y="150" width="46" height="5" rx="2.5" fill="#10B981"/>
+    <rect x="242" y="176" width="70" height="30" rx="6" fill="#F59E0B" fill-opacity="0.22" stroke="#F59E0B" stroke-opacity="0.6"/>
+    <text x="277" y="194" fill="#F8FAFC" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="700" text-anchor="middle">SIMULATE</text>
+  </g>
+</svg>
