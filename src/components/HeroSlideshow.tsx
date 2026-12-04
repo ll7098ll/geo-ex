@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { ArrowRight, Play, Pause, ChevronDown } from 'lucide-react';
 import { TerrainCategory } from '../types';
 import { HeroApertureCanvas } from './kinetic/HeroApertureCanvas';
+import { resolvePublicUrl } from '../utils/assetUrl';
 
 interface HeroSlideshowProps {
   categories: TerrainCategory[];
@@ -42,7 +43,7 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({
             transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
           >
             <img
-              src={activeCategory.image}
+              src={resolvePublicUrl(activeCategory.image)}
               alt={activeCategory.name}
               className="w-full h-full object-cover filter contrast-105 brightness-90"
               referrerPolicy="no-referrer"
@@ -129,7 +130,7 @@ export const HeroSlideshow: React.FC<HeroSlideshowProps> = ({
                   }`}
                 >
                   <img
-                    src={cat.image}
+                    src={resolvePublicUrl(cat.image)}
                     alt={cat.name}
                     className="w-full h-full object-cover filter contrast-115"
                     referrerPolicy="no-referrer"

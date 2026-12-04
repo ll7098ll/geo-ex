@@ -223,7 +223,7 @@ export const GeologicalGuideSlide: React.FC<GeologicalGuideSlideProps> = ({
                   <img
                     ref={imgRef}
                     key={displayImageUrl}
-                    src={displayImageUrl}
+                    src={displayImageUrl.startsWith('/') ? `${import.meta.env.BASE_URL}${displayImageUrl.slice(1)}` : displayImageUrl}
                     alt={`${placeInfo.placeName} - ${placeImageEntry?.title || category?.name || ''}`}
                     loading="eager"
                     decoding="async"
