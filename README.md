@@ -9,7 +9,7 @@
 
 ![Three.js](https://img.shields.io/badge/Three.js-WebGL_3D-000000?style=flat-square&logo=threedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-React_19-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Archive](https://img.shields.io/badge/Archive-165_Geological_Sites-D97706?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](./LICENSE) [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-F59E0B?style=flat-square&logo=githubpages&logoColor=white)](https://ll7098ll.github.io/geo-ex/)
 
-[🌐 라이브 데모](https://ll7098ll.github.io/geo-ex/) · [✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+[🌐 라이브 데모](https://ll7098ll.github.io/geo-ex/) · [✨ 핵심 기능](#-핵심-기능) · [🔄 아키텍처](#-아키텍처-및-워크플로) · [🚀 빠른 시작](#-7-빠른-시작-getting-started) · [📁 프로젝트 구조](#-6-프로젝트-구조-project-structure)
 
 </div>
 
@@ -46,7 +46,7 @@
 
 ---
 
-## 🏗️ 아키텍처 및 워크플로
+## 🔄 아키텍처 및 워크플로
 
 <div align="center">
 
@@ -55,8 +55,6 @@
 </div>
 
 ---
-
-## 📖 상세 안내 및 가이드
 
 ## 📌 1. 프로젝트 개요 (Overview)
 
@@ -89,7 +87,7 @@
 
 ---
 
-## 🧭 3. 4단 풀스크린 스냅 슬라이드 구조 (4-Act Architecture)
+## 🧭 3. 4단 풀스크린 스냅 슬라이드 구조 (4-Act Flow)
 
 고정 마스트헤드(`56px`) 아래 `calc(100vh - 56px)` 규격의 4개 액트(`01`~`04`)가 CSS Scroll Snap, 부드러운 4차 이징 스크롤([`useSlideNavigation`](src/hooks/useSlideNavigation.ts)), 그리고 우측 플로팅 챕터 독([`SlideNavigationDock`](src/components/SlideNavigationDock.tsx))으로 동기화됩니다.
 
